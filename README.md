@@ -50,7 +50,7 @@ Berikut adalah beberapa proyek yang sedang dan telah saya kerjakan:
 ### 🤝 Mari Terhubung
 Saya selalu terbuka untuk kolaborasi, diskusi teknis, atau sekadar berbagi pengalaman mengenai dunia IT dan industri migas.
 
-*   [LinkedIn - Barru Jami Siregar](#) *(Silakan tambahkan link LinkedIn Anda di sini)*
+*   [LinkedIn - Barru Jami Siregar](#https://www.linkedin.com/in/barrujamisrg/)
 *   Email: [barrujamisrg@gmail.com](mailto:barrujamisrg@gmail.com)
 
 *"Technology is best when it brings people together."*
