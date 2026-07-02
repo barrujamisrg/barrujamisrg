@@ -7,7 +7,7 @@ Selamat datang di profil GitHub saya. Saya adalah seorang profesional di industr
 ### 🚀 Tentang Saya
 *   **Purchasing Staff** di PT Hagita Batara Sukses (Supplier instrumen Oil & Gas).
 *   **Mahasiswa Sistem Informasi** di Universitas Bina Sarana Informatika (UBSI).
-*   **Latar Belakang Pendidikan:** Sarjana Teknik Sipil (Universitas Graha Nusantara) & SMK Teknik Komputer & Jaringan (TKJ).
+*   **Latar Belakang Pendidikan:** SMK Teknik Komputer & Jaringan (TKJ).
 *   **Lokasi:** Jakarta, Indonesia.
 
 ---
